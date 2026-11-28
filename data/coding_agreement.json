@@ -1,0 +1,19 @@
+{
+  "events_total": 27,
+  "events_coded_by_author": 27,
+  "dimensions": {
+    "benefit_direction": {
+      "agreement_pct": 81.5,
+      "cohens_kappa": 0.7
+    },
+    "exporter_action": {
+      "agreement_pct": 81.5,
+      "cohens_kappa": 0.61
+    },
+    "main_burden": {
+      "agreement_pct": 77.8,
+      "cohens_kappa": 0.62
+    }
+  },
+  "disagreements": 16
+}

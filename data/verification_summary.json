@@ -1,0 +1,15 @@
+{
+  "claims_total": 49,
+  "claims_checked_by_author": 49,
+  "match": 48,
+  "partly": 1,
+  "mismatch": 0,
+  "issues": [
+    {
+      "claim_id": "C22",
+      "result": "partly",
+      "note": "April 2026 is the PIB release date (1 Apr). The RoSCTL notification itself is dated 31 Mar 2026 (Ministry of Textiles, File No. 12015/12/2026-TTP(Pt. I)). The paper had said the extension came a day after expiry; corrected to 'on the expiry day'."
+    }
+  ],
+  "summary_written": "2026-11-28"
+}

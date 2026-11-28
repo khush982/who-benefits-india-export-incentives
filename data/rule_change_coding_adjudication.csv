@@ -1,0 +1,17 @@
+event_id,dimension,ai_code,author_code,final_code,reason
+S02,benefit_direction,expands,continues,continues,publishing the rates operationalises the RoSCTL benefit already launched rather than expanding it
+D03,benefit_direction,procedural,continues,procedural,it sets conditions for issuing and using RoDTEP credits rather than changing the rebate itself
+D04,benefit_direction,procedural,continues,procedural,"it establishes the claim mechanics (shipping-bill declaration, records, and e-scrips) without altering the underlying benefit"
+D10,benefit_direction,continues,restricts,restricts,it ends AA/EOU/SEZ coverage earlier than the general RoDTEP extension
+D15,benefit_direction,procedural,continues,procedural,it clarifies the scope of the preceding rate cut rather than changing the general benefit level
+S03,exporter_action,no,yes,no,continuation restored the existing scheme automatically; an exporter need only be aware of it
+S07,exporter_action,no,yes,no,the extension preserves the scheme; monitoring a possible replacement is prudent but not a required action
+D05,exporter_action,no,yes,no,longer e-scrip validity is automatic and requires no fresh application or filing
+D10,exporter_action,no,yes,no,"the restriction changes eligibility/end date automatically; an affected exporter may need to plan, but not file anything new"
+D15,exporter_action,no,yes,no,"it is a clarification of the cut's scope, not a new filing or eligibility requirement"
+S03,main_burden,none,learning,none,the continuation takes effect by notification and does not require the exporter to learn a new process
+S05,main_burden,compliance,learning,compliance,the retrospective notification requires checking whether past exports qualify and following the claim process for that period
+D05,main_burden,none,learning,none,the extended validity applies to existing e-scrips without any exporter action
+D08,main_burden,learning,compliance,learning,newly eligible AA/EOU exporters must first understand whether and how the scheme applies to them; the actual claim steps were already established
+D10,main_burden,none,learning,none,the earlier end date operates automatically; no new paperwork is required
+D15,main_burden,none,learning,none,"the food-products clarification does not create a filing, registration, or procedural obligation"

@@ -1,0 +1,133 @@
+{
+  "events_total": 27,
+  "events_by_scheme": {
+    "RoDTEP": 19,
+    "RoSCTL": 8
+  },
+  "events_2026": 7,
+  "whole_scheme_extensions": [
+    {
+      "event_id": "S05",
+      "scheme": "RoSCTL",
+      "issued": "2021-08-13",
+      "valid_until": "2024-03-31",
+      "horizon_months": 31.6,
+      "lead_days": null
+    },
+    {
+      "event_id": "D06",
+      "scheme": "RoDTEP",
+      "issued": "2023-09-26",
+      "valid_until": "2024-06-30",
+      "horizon_months": 9.1,
+      "lead_days": null
+    },
+    {
+      "event_id": "S06",
+      "scheme": "RoSCTL",
+      "issued": "2024-02-01",
+      "valid_until": "2026-03-31",
+      "horizon_months": 25.9,
+      "lead_days": 59
+    },
+    {
+      "event_id": "D07",
+      "scheme": "RoDTEP",
+      "issued": "2024-03-08",
+      "valid_until": "2024-09-30",
+      "horizon_months": 6.8,
+      "lead_days": 114
+    },
+    {
+      "event_id": "D09",
+      "scheme": "RoDTEP",
+      "issued": "2024-09-30",
+      "valid_until": "2025-09-30",
+      "horizon_months": 12.0,
+      "lead_days": 0
+    },
+    {
+      "event_id": "D13",
+      "scheme": "RoDTEP",
+      "issued": "2025-09-30",
+      "valid_until": "2026-03-31",
+      "horizon_months": 6.0,
+      "lead_days": 0
+    },
+    {
+      "event_id": "S07",
+      "scheme": "RoSCTL",
+      "issued": "2026-03-31",
+      "valid_until": "2026-09-30",
+      "horizon_months": 6.0,
+      "lead_days": 0
+    },
+    {
+      "event_id": "D18",
+      "scheme": "RoDTEP",
+      "issued": "2026-03-31",
+      "valid_until": "2026-09-30",
+      "horizon_months": 6.0,
+      "lead_days": 0
+    },
+    {
+      "event_id": "D19",
+      "scheme": "RoDTEP",
+      "issued": "2026-09-30",
+      "valid_until": "2026-12-31",
+      "horizon_months": 3.0,
+      "lead_days": 0
+    }
+  ],
+  "retrospective_events": [
+    {
+      "event_id": "S03",
+      "scheme": "RoSCTL",
+      "issued": "2020-04-17",
+      "applied_from": "2020-04-01",
+      "days_retrospective": 16
+    },
+    {
+      "event_id": "S04",
+      "scheme": "RoSCTL",
+      "issued": "2021-07-14",
+      "applied_from": "2021-01-01",
+      "days_retrospective": 194
+    },
+    {
+      "event_id": "S05",
+      "scheme": "RoSCTL",
+      "issued": "2021-08-13",
+      "applied_from": "2021-01-01",
+      "days_retrospective": 224
+    },
+    {
+      "event_id": "D02",
+      "scheme": "RoDTEP",
+      "issued": "2021-08-17",
+      "applied_from": "2021-01-01",
+      "days_retrospective": 228
+    },
+    {
+      "event_id": "D11",
+      "scheme": "RoDTEP",
+      "issued": "2025-03-20",
+      "applied_from": "2025-01-01",
+      "days_retrospective": 78
+    },
+    {
+      "event_id": "D16",
+      "scheme": "RoDTEP",
+      "issued": "2026-03-23",
+      "applied_from": "2026-02-23",
+      "days_retrospective": 28
+    }
+  ],
+  "extensions_issued_on_or_after_expiry": [
+    "S07",
+    "D09",
+    "D13",
+    "D18",
+    "D19"
+  ]
+}

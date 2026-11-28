@@ -1,0 +1,33 @@
+{
+  "schedule": "Appendix 4R w.e.f. 10.10.2024 (Notification 32/2024-25)",
+  "tariff_lines_ch50_60": 1437,
+  "lines_with_value_cap": 715,
+  "rate_pct_median_line": 1.4,
+  "rate_pct_range_lines": [
+    0.5,
+    3.6
+  ],
+  "hs6_codes": 535,
+  "hs6_codes_with_2025_exports": 522,
+  "exports_2025_usd_bn": 14.57,
+  "usd_inr_mean_cut_period": 91.8457,
+  "rbi_rates_used": 18,
+  "annual_entitlement_inr_crore": 3087.0,
+  "effective_rate_pct": 2.31,
+  "share_of_export_value_where_cap_could_not_be_applied_pct": 24.4,
+  "cut_days": 28,
+  "reduction_during_cut_inr_crore": 118.0,
+  "effective_rate_by_chapter_pct": {
+    "50": 1.42,
+    "51": 1.03,
+    "52": 3.27,
+    "53": 1.36,
+    "54": 1.65,
+    "55": 2.0,
+    "56": 1.16,
+    "57": 1.67,
+    "58": 0.9,
+    "59": 0.99,
+    "60": 2.45
+  }
+}
